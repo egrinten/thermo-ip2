@@ -4,6 +4,7 @@
 import numpy as np
 import matplotlib.pyplot as plt
 ```
+print('hello')
 
 ```{warning}
 Vergeet niet naar main te gaan, te pullen, een nieuwe branch te maken vanaf main en daarin verder te werken!
@@ -322,7 +323,7 @@ for i in range(100):
     ### YOUR CODE HERE ###
 
 # plot de figuur van de kinetische energie als functie van de tijd. 
-### YOUR CODE HERE ###
+### YOUR CODE HERE hallo ###
 ```
 
 ```{exercise} 
